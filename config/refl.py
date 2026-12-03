@@ -168,4 +168,4 @@ def _expose(backbone: str, reward: str):
 for _backbone in ("sd35m", "zimage"):
     for _reward in (REWARDS if _backbone == "sd35m" else SCALAR_REWARDS):
         globals()[f"refl_{_backbone}_{_reward}"] = _expose(_backbone, _reward)
-refl_sd35m_open3 = refl_sd35m_multi_open3
+refl_sd35m_open3 = globals()["refl_sd35m_multi_open3"]
