@@ -49,7 +49,7 @@ Documentation = "https://diffusionopsd.github.io/"
 Repository = "https://github.com/worldbench/DiffusionOPSD"
 
 [tool.setuptools]
-packages = ["diffusionopsd", "diffusionopsd.diffusers_patch", "diffusionopsd.video"]
+packages = ["diffusionopsd", "diffusionopsd.diffusers_patch", "diffusionopsd.video", "diffusionopsd.curriculum"]
 package-dir = {diffusionopsd = "src"}
 
 [tool.setuptools.package-data]
